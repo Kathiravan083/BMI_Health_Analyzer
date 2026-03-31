@@ -1,0 +1,23 @@
+{
+  "name": "health_analyzer",
+  "version": "1.0.0",
+  "description": "BMI and Health Analysis Tool",
+  "main": "src/script.js",
+  "scripts": {
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "start": "http-server"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "http-server": "^14.1.1"
+  },
+  "keywords": [
+    "health",
+    "bmi",
+    "calculator"
+  ],
+  "author": "",
+  "license": "ISC"
+}
